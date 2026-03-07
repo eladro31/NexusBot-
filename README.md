@@ -1,1 +1,2 @@
 # NexusBot-
+Pasos OBLIGATORIOS Extraer Nexusbot a el almacenamiento nativo del celular o dispositivo 1 TENER TERMUX 2 INSTALAR FUERA DE DIRECTORIO FS PATH: npm install fs path 3 INSTALAR FUERA DE DIRECTORIO YT-DLP : pkg install yt-dlp EN CASO DE NO FUNCIONAR PROBAR ADENTRO DE LA CARPETA FINALMENTE INTRODUCE: CD /storage/emulated/0/Nexusbot/ y despues de estar ahi pon : node index listo pon tu numero llegara una notificacion a tu celular e introduce el codigo que dice termux
